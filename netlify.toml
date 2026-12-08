@@ -1,0 +1,9 @@
+[build]
+  publish   = "."
+  functions = "netlify/functions"
+
+# Optional: allow calling the function as /api/telegram/<method>
+[[redirects]]
+  from   = "/api/telegram/*"
+  to     = "/.netlify/functions/telegram/:splat"
+  status = 200
